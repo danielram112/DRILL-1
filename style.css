@@ -1,0 +1,16 @@
+body{
+
+}
+.hero-image {
+    background-image: url(STAR.jpg); 
+    height: 20%;
+    
+}
+
+.hero-text {
+    font-family: "Anton", sans-serif;
+    color: lightblue;
+    text-align: center;
+    padding: 10px;
+    
+}
